@@ -1,0 +1,17 @@
+[2026-06-04T06:23:02.524+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: astrafarm_pipeline.transformar_dados scheduled__2026-06-03T00:00:00+00:00 [queued]>
+[2026-06-04T06:23:02.546+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: astrafarm_pipeline.transformar_dados scheduled__2026-06-03T00:00:00+00:00 [queued]>
+[2026-06-04T06:23:02.547+0000] {taskinstance.py:2171} INFO - Starting attempt 1 of 2
+[2026-06-04T06:23:02.567+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): transformar_dados> on 2026-06-03 00:00:00+00:00
+[2026-06-04T06:23:02.575+0000] {standard_task_runner.py:60} INFO - Started process 58 to run task
+[2026-06-04T06:23:02.580+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'astrafarm_pipeline', 'transformar_dados', 'scheduled__2026-06-03T00:00:00+00:00', '--job-id', '13', '--raw', '--subdir', 'DAGS_FOLDER/astrafarm_dag.py', '--cfg-path', '/tmp/tmpaw26zhf2']
+[2026-06-04T06:23:02.585+0000] {standard_task_runner.py:88} INFO - Job 13: Subtask transformar_dados
+[2026-06-04T06:23:02.694+0000] {task_command.py:423} INFO - Running <TaskInstance: astrafarm_pipeline.transformar_dados scheduled__2026-06-03T00:00:00+00:00 [running]> on host 9d4b6318002b
+[2026-06-04T06:23:02.850+0000] {taskinstance.py:2481} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='astrafarm' AIRFLOW_CTX_DAG_ID='astrafarm_pipeline' AIRFLOW_CTX_TASK_ID='transformar_dados' AIRFLOW_CTX_EXECUTION_DATE='2026-06-03T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-03T00:00:00+00:00'
+[2026-06-04T06:23:02.854+0000] {logging_mixin.py:188} INFO - 🔄 INICIANDO TRANSFORMAÇÃO...
+[2026-06-04T06:23:02.874+0000] {logging_mixin.py:188} INFO - 📊 Registros antes da limpeza: 1000
+[2026-06-04T06:23:02.927+0000] {logging_mixin.py:188} INFO - 📊 Registros após limpeza: 1000
+[2026-06-04T06:23:02.950+0000] {logging_mixin.py:188} INFO - ✅ Transformação concluída!
+[2026-06-04T06:23:02.953+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-06-04T06:23:02.973+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=astrafarm_pipeline, task_id=transformar_dados, execution_date=20260603T000000, start_date=20260604T062302, end_date=20260604T062302
+[2026-06-04T06:23:02.995+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-06-04T06:23:03.039+0000] {taskinstance.py:3281} INFO - 1 downstream tasks scheduled from follow-on schedule check

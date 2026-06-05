@@ -1,0 +1,15 @@
+[2026-06-04T06:23:55.567+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: astrafarm_pipeline.extrair_dados manual__2026-06-04T06:23:49.250856+00:00 [queued]>
+[2026-06-04T06:23:55.579+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: astrafarm_pipeline.extrair_dados manual__2026-06-04T06:23:49.250856+00:00 [queued]>
+[2026-06-04T06:23:55.580+0000] {taskinstance.py:2171} INFO - Starting attempt 1 of 2
+[2026-06-04T06:23:55.599+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): extrair_dados> on 2026-06-04 06:23:49.250856+00:00
+[2026-06-04T06:23:55.605+0000] {standard_task_runner.py:60} INFO - Started process 90 to run task
+[2026-06-04T06:23:55.608+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'astrafarm_pipeline', 'extrair_dados', 'manual__2026-06-04T06:23:49.250856+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/astrafarm_dag.py', '--cfg-path', '/tmp/tmpzqln_dyy']
+[2026-06-04T06:23:55.612+0000] {standard_task_runner.py:88} INFO - Job 15: Subtask extrair_dados
+[2026-06-04T06:23:55.692+0000] {task_command.py:423} INFO - Running <TaskInstance: astrafarm_pipeline.extrair_dados manual__2026-06-04T06:23:49.250856+00:00 [running]> on host 9d4b6318002b
+[2026-06-04T06:23:55.877+0000] {taskinstance.py:2481} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='astrafarm' AIRFLOW_CTX_DAG_ID='astrafarm_pipeline' AIRFLOW_CTX_TASK_ID='extrair_dados' AIRFLOW_CTX_EXECUTION_DATE='2026-06-04T06:23:49.250856+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-04T06:23:49.250856+00:00'
+[2026-06-04T06:23:55.881+0000] {logging_mixin.py:188} INFO - 🌍 INICIANDO EXTRAÇÃO DE DADOS...
+[2026-06-04T06:23:55.945+0000] {logging_mixin.py:188} INFO - ✅ 1000 registros extraídos com sucesso!
+[2026-06-04T06:23:55.946+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-06-04T06:23:55.971+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=astrafarm_pipeline, task_id=extrair_dados, execution_date=20260604T062349, start_date=20260604T062355, end_date=20260604T062355
+[2026-06-04T06:23:56.024+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-06-04T06:23:56.080+0000] {taskinstance.py:3281} INFO - 1 downstream tasks scheduled from follow-on schedule check

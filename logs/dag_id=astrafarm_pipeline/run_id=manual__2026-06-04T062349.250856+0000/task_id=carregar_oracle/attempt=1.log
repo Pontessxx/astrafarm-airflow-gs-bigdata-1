@@ -1,0 +1,15 @@
+[2026-06-04T06:24:07.283+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: astrafarm_pipeline.carregar_oracle manual__2026-06-04T06:23:49.250856+00:00 [queued]>
+[2026-06-04T06:24:07.298+0000] {taskinstance.py:1957} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: astrafarm_pipeline.carregar_oracle manual__2026-06-04T06:23:49.250856+00:00 [queued]>
+[2026-06-04T06:24:07.299+0000] {taskinstance.py:2171} INFO - Starting attempt 1 of 2
+[2026-06-04T06:24:07.315+0000] {taskinstance.py:2192} INFO - Executing <Task(PythonOperator): carregar_oracle> on 2026-06-04 06:23:49.250856+00:00
+[2026-06-04T06:24:07.322+0000] {standard_task_runner.py:60} INFO - Started process 118 to run task
+[2026-06-04T06:24:07.327+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'astrafarm_pipeline', 'carregar_oracle', 'manual__2026-06-04T06:23:49.250856+00:00', '--job-id', '17', '--raw', '--subdir', 'DAGS_FOLDER/astrafarm_dag.py', '--cfg-path', '/tmp/tmp0qqkiuhh']
+[2026-06-04T06:24:07.332+0000] {standard_task_runner.py:88} INFO - Job 17: Subtask carregar_oracle
+[2026-06-04T06:24:07.425+0000] {task_command.py:423} INFO - Running <TaskInstance: astrafarm_pipeline.carregar_oracle manual__2026-06-04T06:23:49.250856+00:00 [running]> on host 9d4b6318002b
+[2026-06-04T06:24:07.563+0000] {taskinstance.py:2481} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='astrafarm' AIRFLOW_CTX_DAG_ID='astrafarm_pipeline' AIRFLOW_CTX_TASK_ID='carregar_oracle' AIRFLOW_CTX_EXECUTION_DATE='2026-06-04T06:23:49.250856+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-04T06:23:49.250856+00:00'
+[2026-06-04T06:24:07.567+0000] {logging_mixin.py:188} INFO - 📦 INICIANDO CARGA NO ORACLE...
+[2026-06-04T06:24:23.482+0000] {logging_mixin.py:188} INFO - ✅ 1000 registros inseridos no Oracle!
+[2026-06-04T06:24:23.483+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-06-04T06:24:23.501+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=astrafarm_pipeline, task_id=carregar_oracle, execution_date=20260604T062349, start_date=20260604T062407, end_date=20260604T062423
+[2026-06-04T06:24:23.552+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-06-04T06:24:23.576+0000] {taskinstance.py:3281} INFO - 0 downstream tasks scheduled from follow-on schedule check
